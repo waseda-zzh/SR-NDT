@@ -1,0 +1,51 @@
+lidar_frame: "velodyne"
+lidar_topic: "/semantic_result"
+odom_topic : "/leg_odom"
+imu_topic  : "/imu"
+
+geometry_weight: 0.5
+semantic_weight: 0.4
+
+circular_leaf_size_radical: 5.0
+circular_leaf_size_theta: 32.0
+circular_leaf_size_height: 1.0
+circular_theta_subdiv_radius: 30.0
+circular_theta_subdiv_mult: 1
+circular_arc_cap: 1.0
+vertical_angle_fix: -0.075
+
+boundary_semantic_only: true
+
+dynamic_filter_mode: 2
+dyn_point_tau: 0.05
+dyn_cluster_min: 5
+dynamic_filter_log: ""
+map_dump_path: ""
+
+odom_lidar_topic : "/repub_points"
+output_odom_topic: "/ndt_odom"
+
+debug_print: true
+use_odom   : false
+use_imu    : false
+
+imu_upside_down: false
+odom_inverse: true
+incremental_voxel_update: true
+pub_dynamic_map: false
+use_semantic: true
+thread_num: 24
+dynamic_map_size: 20
+save_frame_point: 10
+
+baselink2LiDAR: [0, 0, 0, 0, 0, 0]
+
+resolution: 1.0
+step_size: 0.1
+trans_epsilon: 0.01
+max_iterations: 30
+
+leaf_size: 0.5
+min_scan_range: 5.0
+max_scan_range: 100.0
+min_add_scan_shift:  1.0

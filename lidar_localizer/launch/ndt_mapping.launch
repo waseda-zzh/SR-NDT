@@ -1,0 +1,10 @@
+<launch>
+  <node type="rviz" name="rviz_mapper" pkg="rviz" args="-d $(find lidar_localizer)/rviz/ndt_mapping.rviz" />
+
+  <arg name="config_file" default="$(find lidar_localizer)/config/ndt_mapping.yaml" />
+
+  <node pkg="lidar_localizer" type="ndt_mapping" name="lidar_odom" output="screen">
+    <rosparam command="load" file="$(arg config_file)"/>
+  </node>
+
+</launch>
